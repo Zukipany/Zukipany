@@ -20,6 +20,19 @@ algorithms. Based in Munich.
 
 ### Hackathons
 
+<a href="https://github.com/Zukipany/AMI">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hackatum-logo-light.png">
+    <img src="assets/hackatum-logo-dark.png" alt="hackaTUM" height="28">
+  </picture>
+</a>
+
+**hackaTUM 2026 · Avelios challenge VIP: Virtual Interview Patient**
+
+| Project | What it is | Built with |
+|---|---|---|
+| [**AMI**](https://github.com/Zukipany/AMI) | A virtual patient medical students can talk to: Emma, a live 3D patient who only tells you what you ask, an iPad app to take the history by hand, and a physician-grounded evaluation of every part of it. Built in a team of four; I built the iPad app and the website | SwiftUI, Apple Pencil, JavaScript, Three.js, Python |
+
 <a href="https://github.com/f89pkdtkhw-lab/tum-ai-boq-assistant">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/tumai-logo-light.png">
