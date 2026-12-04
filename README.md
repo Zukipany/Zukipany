@@ -146,13 +146,30 @@ and layers of protection against online casinos, all without data leaving the ph
 
 ### PhysioMotion
 
-Physiotherapy at home with Apple Watch and iPhone. The watch's gyroscope, accelerometer and attitude data detect and
-count joint movements for hand, arm, neck and leg exercises; therapists assign programs in PhysioPortal on the Mac.
-<sub>(source private)</sub>
+Physiotherapy at home with Apple Watch and iPhone: the device you wear measures the movement, so exercises are counted
+and scored instead of guessed. A therapist assigns a program in PhysioPortal on the Mac, and it reaches the patient
+through CloudKit.
+
+**How the Apple Watch part works**
+
+- **Measuring:** during an exercise the watch streams Core Motion attitude (roll, pitch, yaw) 50 times a second and
+  turns the axis that matters for that joint into degrees, for example forearm roll for wrist pronation.
+- **Counting:** a rep counts when the angle enters the exercise's target range (say 60°–90°) and is held there for the
+  required time. Points scale with how much of the hold you managed, and the peak angle of each rep is kept as range of
+  motion.
+- **Feedback:** a ring fills as you move toward the target, an inner ring shows the hold, and the watch taps your wrist
+  for each finished rep, so you never need to look at a screen.
+- **Staying alive:** each set runs as a HealthKit workout with an extended runtime session, so the watch keeps measuring
+  with the screen down and the session lands in the Health app.
+- **Syncing:** results go to the iPhone over WatchConnectivity and to CloudKit, where History charts range of motion
+  over time and the therapist sees the same numbers.
+
+Wrist and hand exercises use the watch on the wrist or in a hand band; neck, knee and ankle exercises use the iPhone
+in a chest, thigh or ankle strap, measured the same way. <sub>(source private)</sub>
 
 <p>
   <img src="assets/physio/1-home.jpg" alt="PhysioMotion home" width="32%">
-  <img src="assets/physio/2-exercise.jpg" alt="PhysioMotion exercise with device setup" width="32%">
+  <img src="assets/physio/2-exercise.jpg" alt="PhysioMotion exercise with Apple Watch setup and steps" width="32%">
   <img src="assets/physio/3-library.jpg" alt="PhysioMotion exercise library" width="32%">
 </p>
 
