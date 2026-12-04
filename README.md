@@ -183,9 +183,10 @@ older people, with fall detection, a dropped-phone finder and a help ladder to a
 Built in Munich, early working prototype. [Repository](https://github.com/Zukipany/beistand)
 
 <p>
-  <img src="https://raw.githubusercontent.com/Zukipany/beistand/main/docs/screenshots/welcome.jpg" alt="Beistand welcome" width="32%">
-  <img src="https://raw.githubusercontent.com/Zukipany/beistand/main/docs/screenshots/question.jpg" alt="Beistand setup question" width="32%">
-  <img src="https://raw.githubusercontent.com/Zukipany/beistand/main/docs/screenshots/home.jpg" alt="Beistand home with big buttons" width="32%">
+  <img src="https://raw.githubusercontent.com/Zukipany/beistand/main/docs/screenshots/home.jpg" alt="Beistand home with big buttons" width="24%">
+  <img src="https://raw.githubusercontent.com/Zukipany/beistand/main/docs/screenshots/fall.jpg" alt="Beistand fall alarm with countdown" width="24%">
+  <img src="https://raw.githubusercontent.com/Zukipany/beistand/main/docs/screenshots/scam.jpg" alt="Beistand scam check" width="24%">
+  <img src="https://raw.githubusercontent.com/Zukipany/beistand/main/docs/screenshots/persons.jpg" alt="Beistand modes for each person" width="24%">
 </p>
 
 <sub>SwiftUI · Vision · Speech · FastAPI · Claude</sub>
