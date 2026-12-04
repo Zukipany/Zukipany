@@ -57,12 +57,7 @@ money and markets (traday), habits and wellbeing (NoBet), and AI tools for real 
 
 ### AMI · Virtual Interview Patient
 
-<a href="https://github.com/Zukipany/AMI">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hackatum-logo-light.png">
-    <img src="assets/hackatum-logo-dark.png" alt="hackaTUM" height="24">
-  </picture>
-</a>&nbsp;&nbsp;<sub><b>hackaTUM 2026 · Avelios challenge VIP</b></sub>
+<a href="https://github.com/Zukipany/AMI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hackatum-logo-light.png"><img src="assets/hackatum-logo-dark.png" alt="hackaTUM" height="24"></picture></a>&nbsp;&nbsp;<sub><b>hackaTUM 2026 · Avelios challenge VIP</b></sub>
 
 A virtual patient medical students can actually talk to. Emma, a live 3D patient, answers with her own voice, face
 and body and only tells you what you ask; she squints at the light until you dim it. You take the history by hand in
@@ -165,12 +160,7 @@ count joint movements for hand, arm, neck and leg exercises; therapists assign p
 
 ### LV Scout
 
-<a href="https://github.com/f89pkdtkhw-lab/tum-ai-boq-assistant">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tumai-logo-light.png">
-    <img src="assets/tumai-logo-dark.png" alt="TUM.ai" height="24">
-  </picture>
-</a>&nbsp;&nbsp;<sub><b>TUM.ai Construction Hackathon 2026 · Challenge A</b></sub>
+<a href="https://github.com/f89pkdtkhw-lab/tum-ai-boq-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tumai-logo-light.png"><img src="assets/tumai-logo-dark.png" alt="TUM.ai" height="24"></picture></a>&nbsp;&nbsp;<sub><b>TUM.ai Construction Hackathon 2026 · Challenge A</b></sub>
 
 AI review and pricing assistant for bills of quantities (LV): upload GAEB, Excel or PDF and get ranked errors, risks
 and Nachtrag potential, each with its item number and source, plus a price estimate with a range. Built in a team of
