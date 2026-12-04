@@ -11,8 +11,17 @@ you can **watch think**. Based in Munich.
   <img alt="TUM.ai 2026" src="https://img.shields.io/badge/TUM.ai-Construction%20Hackathon%202026-111111?style=flat-square">
 </p>
 
-**What I work on:** health and medical education (AMI, PhysioMotion, Beistand), mobility (iDrive, DriveDesk),
-money and markets (traday), habits and wellbeing (NoBet), and AI tools for real trades (LV Scout).
+**What I work on**
+
+- **Health and wellbeing:** Beistand (an iPhone app that adapts to what each person finds hard), NoBet (quitting
+  gambling) and PhysioMotion (physiotherapy measured by Apple Watch).
+- **Medical education:** AMI, a virtual patient that medical students interview by voice.
+- **Finance:** traday (a day-trading bot) and the Inflation Inequality & Debt Pressure Model (who gets hurt most when
+  prices and rates rise).
+- **Mobility:** iDrive and DriveDesk, driving logs and fleet costs for people and companies.
+- **Algorithms you can watch think:** AYOE (Monte Carlo antimatter simulation), Pathrithm (pathfinding on real
+  streets), the Maze Algorithm Visualizer and NeuralTaught (neural networks from scratch), each built to show every step.
+- **AI for real trades:** LV Scout, a review and pricing assistant for construction bills of quantities.
 
 ### Skills
 
@@ -217,8 +226,8 @@ Built in Munich, early working prototype. [Repository](https://github.com/Zukipa
 | [**AYOE**](https://github.com/Zukipany/AYOE) | Monte Carlo simulator of CERN's antimatter chain, from 10¹³ protons to about 20 trapped antihydrogen atoms | Python |
 | [**Pathrithm**](https://github.com/Zukipany/Pathrithm) | Dijkstra, A\*, BFS, DFS and more, animated on real OpenStreetMap streets | Python, FastAPI, React |
 | [**Maze Algorithm Visualizer**](https://github.com/Zukipany/AlgorithmsVisualization) | Nine search algorithms and five maze generators, step by step, with a race mode | JavaScript, canvas |
-| [**Inflation Inequality & Debt Pressure Model**](https://github.com/Zukipany/Inflation-Inequality-and-Debt-Pressure-Model) | How inflation, rate hikes and income shocks hit low, middle and high-income households differently | Python, Streamlit |
 | [**NeuralTaught**](https://github.com/Zukipany/NeuralTaught) | Learn neural networks from first principles: an animated terminal course and a browser app, no ML libraries | Python, JavaScript |
+| [**Inflation Inequality & Debt Pressure Model**](https://github.com/Zukipany/Inflation-Inequality-and-Debt-Pressure-Model) | How inflation, rate hikes and income shocks hit low, middle and high-income households differently | Python, Streamlit |
 | [**Mendhub**](https://github.com/Zukipany/mendhub) | Repair café platform: events, bookings for broken items, fixers and repair logs. Work in progress | Django, Django REST Framework |
 | [**TableTop Nights**](https://github.com/Zukipany/tabletop-nights) | Web app for a board game group: game shelf, players and game nights | Django |
 
