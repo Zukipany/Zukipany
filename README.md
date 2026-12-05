@@ -13,6 +13,8 @@ you can **watch think**. Based in Munich.
 
 **What I work on**
 
+- **Energy and buildings:** Facet, solar, batteries and energy renovation planned on a 3D map of every building in
+  Bavaria.
 - **Health and wellbeing:** Beistand (an iPhone app that adapts to what each person finds hard), NoBet (quitting
   gambling) and PhysioMotion (physiotherapy measured by Apple Watch).
 - **Medical education:** AMI, a virtual patient that medical students interview by voice.
@@ -63,6 +65,31 @@ you can **watch think**. Based in Munich.
 > [christodontchev@gmail.com](mailto:christodontchev@gmail.com).
 
 ---
+
+### Facet · solar and renovation on a 3D map of Bavaria
+
+Solar, batteries, roofs, facades, windows and heat pumps, planned on a real 3D map of every building in Bavaria.
+Facet turns free government data (3D buildings, 20 cm aerial photos, surface models) and satellite weather into a
+planning and sales tool: fly from the globe down to one house, watch the sun and the shadows of neighbouring houses
+and trees cross its roof hour by hour, place panels where they earn the most, and price insulation, windows, a new
+roof or a heat pump from measured quantities. Every result comes from a simulation of all 8,760 hours of a year.
+Built for the installers and renovation companies that sell these things, with their own products and prices.
+[Repository](https://github.com/Zukipany/facet)
+
+<p align="center"><img src="assets/facet/demo.webp" width="100%" alt="Facet: flying from the globe down to a house in Munich, then a summer day with moving shadows on the solar panels"></p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/Zukipany/facet/main/screenshots/2-house-light.jpg" alt="A house on the 3D map with its roof faces and yearly yield" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/Zukipany/facet/main/screenshots/4-planner.jpg" alt="House planner with customer profile, offer variants and the sun simulation" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/Zukipany/facet/main/screenshots/12-real-windows-3d.jpg" alt="Measured windows and balconies drawn on the 3D building" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/Zukipany/facet/main/screenshots/10-renovate-heat-loss.jpg" alt="Heat-loss view of a building for the energy renovation" width="100%"></td>
+  </tr>
+</table>
+
+<sub>three.js · Python · Bavarian open data (LoD2, DOP20, DOM20) · PVGIS · Mac app in Swift</sub>
 
 ### AMI · Virtual Interview Patient
 
