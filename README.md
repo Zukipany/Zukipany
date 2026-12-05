@@ -13,14 +13,14 @@ you can **watch think**. Based in Munich.
 
 **What I work on**
 
+- **Medical education:** AMI, a virtual patient that medical students interview by voice.
+- **Mobility:** iDrive and DriveDesk, driving logs and fleet costs for people and companies.
 - **Energy and buildings:** Facet (solar, batteries and energy renovation planned on a 3D map of every building in
   Bavaria).
 - **Health and wellbeing:** Beistand (an iPhone app that adapts to what each person finds hard), NoBet (quitting
   gambling) and PhysioMotion (physiotherapy measured by Apple Watch).
-- **Medical education:** AMI, a virtual patient that medical students interview by voice.
 - **Finance:** traday (a day-trading bot) and the Inflation Inequality & Debt Pressure Model (who gets hurt most when
   prices and rates rise).
-- **Mobility:** iDrive and DriveDesk, driving logs and fleet costs for people and companies.
 - **Algorithms you can watch think:** AYOE (Monte Carlo antimatter simulation), Pathrithm (pathfinding on real
   streets), the Maze Algorithm Visualizer and NeuralTaught (neural networks from scratch), each built to show every step.
 - **AI for real trades:** LV Scout, a review and pricing assistant for construction bills of quantities.
